@@ -1,45 +1,52 @@
 import { 
   preLoader,
-  vidLinks,
-  mobileVidLinks,
+  externalLinks,
   gsapRegisters,
   clickEvents,
   mobileNavSetup,
-  animateSection,
-  sectionsSetup,
-  mobileAnimateSection,
-  mobileSectionsSetup
+  animateSection
 } from './index.js';
  
 
-// $(window).on('beforeunload', function() {
-//   $(window).scrollTop(0);
-// });
+$(window).on('beforeunload', function() {
+  $(window).scrollTop(0);
+});
 
-window.onbeforeunload = function () {
-  window.scrollTo(0, 0);
-}
 
 window.addEventListener('load', function() {
+    // Setup Basic Functionality
     preLoader();
+    // externalLinks();
     gsapRegisters();
+    animateSection();
+    // clickEvents();
+    // mobileNavSetup();
     
-    if (screen.width <= 1024){
-      mobileSectionsSetup();
-      mobileVidLinks();
-      mobileAnimateSection();
-    } else {
-      sectionsSetup();
-      vidLinks();
-      animateSection();
+    
+    if($('body').hasClass('page-home')) {
+      
+    }
+
+    if($('body').hasClass('page-projects')) {
+      
     }
     
-    
-    
-      
-      
+  
+  if ($(window).width() <= 1024) {
+    // mobileNavSetup();
+  }
+  else {
+  
+  }  
+  
 })
 
 window.addEventListener('resize', function() {
 
+  if ($(window).width() < 1024) {
+
+  }
+  else {
+
+ }
 });

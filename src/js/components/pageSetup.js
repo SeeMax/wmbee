@@ -1,33 +1,27 @@
-import { 
-  animateSection,
-} from './index.js';
-
 export let preLoader = () => {
   let tl = new gsap.timeline({
-    defaults:{
-      duration:0.5,
-    },
-    
-    // ease:'power4.out',
+    duration:0.05,
+    ease:'power4.out',
     onComplete: function(){
-      // alert('out');
       $('#preloader').remove();
     }
   })
-  tl.to('.preloaderSVG', {scale:0},"loadOut");
-	tl.to('#preloader', {opacity:0,duration:0.3},"loadOut2");
+  tl.to('#preloader svg', {scale:0})
+	tl.to('#preloader', {opacity:0})
 }
 
-export let vidLinks= () => {
-	let thisSrc = $('.iframeHolder').attr('data-desktop-vid');
-  // console.log(thisSrc);
-  $('.iframeEmpty').attr('src', 'https://player.vimeo.com/video/'+thisSrc+'?h=25f334e956&title=0&byline=0&portrait=0') 
-}
-
-export let mobileVidLinks= () => {
-	let thisSrc = $('.iframeHolder').attr('data-mobile-vid');
-  // console.log(thisSrc);
-  $('.iframeEmpty').attr('src', 'https://player.vimeo.com/video/'+thisSrc+'?h=25f334e956&title=0&byline=0&portrait=0') 
+export let externalLinks= () => {
+	// console.log('external link');
+  $('a').each(function() {
+    let a = new RegExp('/' + window.location.host + '/');
+    if(!a.test(this.href)) {
+      $(this).on('click', function(event) {
+        event.preventDefault();
+        event.stopPropagation();
+        window.open(this.href, '_blank');
+      });
+    }
+  });
 }
 
 export let smoothScrolling = (theLink) => {

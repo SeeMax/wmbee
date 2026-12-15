@@ -322,6 +322,7 @@ function seemax_custom_excerpt_more($more) {
   return '<a href="'. get_permalink($post->ID) . '">'. __(' ...Read More') .'</a>';
 } add_filter('excerpt_more', 'seemax_custom_excerpt_more');
 
+
 // Pagination for paged posts, Page 1, Page 2, Page 3, with Next and Previous Links, No plugin
 function html5wp_pagination() {
   global $wp_query;

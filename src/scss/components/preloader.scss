@@ -16,23 +16,14 @@
 	svg {
 		width:auto;
 		height:50vh;
-
-		path {
-			fill:none;
-			stroke:$yellow4;
-			stroke-width:3;
-		}
+		perspective: 10px;
+		fill:red;
 	}
 
 	// Set Animation - see below
 	.rotateAnim1 {
 		transform-origin: 50% 50%;
-		animation:rotate1 4s infinite linear;
-	}
-
-	.rotateAnim2 {
-		transform-origin: 50% 50%;
-		animation:rotate2 4s infinite linear;
+		animation:rotate1 1s infinite linear;
 	}
 }
 
@@ -43,15 +34,6 @@
 	}
 	100% {
 		transform: rotate(360deg);
-	}
-}
-
-@keyframes rotate2 {
-	0% {
-		transform: rotate(360deg);
-	}
-	100% {
-		transform: rotate(0deg);
 	}
 }
 

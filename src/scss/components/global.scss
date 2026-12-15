@@ -5,16 +5,6 @@ html, body {
 	width:100%;
 }
 
-::-webkit-scrollbar {
-  display: none;
-}
-
-/* Hide scrollbar for IE, Edge and Firefox */
-html {
-  -ms-overflow-style: none;  /* IE and Edge */
-  scrollbar-width: none;  /* Firefox */
-}
-
 body {
 	font:200 16px/28px 'Be Vietnam Pro', sans-serif;
 	color:black;
@@ -33,7 +23,6 @@ main {
 	position: relative;
 	min-height: 100%;
 	width:100%;
-	background:black;
 }
 
 section {
@@ -171,12 +160,15 @@ hr {
 }
 
 .seemax-button {
+	font-family: 'Didot', sans-serif;
 	position: relative;
-	background-color:black;
-	// font-weight: 200;
-	color:$yellow4;
+	text-transform: uppercase;
+	background-color: $yellow4;
+	font-weight: 400;
+	color:white;
 	padding:10px 25px;
 	transition:all .3s ease;
+	box-shadow: 0px 3px 2px 0px rgba(0,0,0,0.0);
 
 	a {
 		color:white;
@@ -274,6 +266,7 @@ input[type="email"] {
 		border-bottom:0px solid red;
 	}
 }
+
 
 // 1024px And Below
 @media screen and (max-width: 1024px){

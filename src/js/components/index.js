@@ -1,7 +1,6 @@
 export {
   preLoader,
-  vidLinks,
-  mobileVidLinks,
+  externalLinks,
   smoothScrolling,
   mobileNavSetup
 } from './pageSetup.js'
@@ -21,17 +20,3 @@ export {
 export {
   animateSection
 } from './animateSection.js'
-
-export {
-  sectionsSetup
-} from './sectionsSetup'
-
-
-export {
-  mobileSectionsSetup
-} from './mobileSectionsSetup'
-
-export {
-  mobileAnimateSection
-} from './mobileAnimateSection'
-
